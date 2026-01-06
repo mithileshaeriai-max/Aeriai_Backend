@@ -1,0 +1,10 @@
+# Python
+venv/
+__pycache__/
+.env
+
+# Alembic
+*.log
+
+# OS
+.DS_Store
